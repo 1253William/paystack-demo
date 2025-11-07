@@ -1,0 +1,30 @@
+{
+  "name": "paystack-demo",
+  "version": "1.0.0",
+  "description": "A simple backend integration template for Paystack Payments, built with Node.js, Express, and Axios, and designed for easy testing in Postman before connecting to a frontend (React, Vue, etc).",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1253William/paystack-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/1253William/paystack-demo/issues"
+  },
+  "homepage": "https://github.com/1253William/paystack-demo#readme",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
